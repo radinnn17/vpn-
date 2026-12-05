@@ -1,0 +1,29 @@
+{
+  "_note": "Every URL below was copied verbatim from the project's public README as shown in a web search on 2026-12-05. None was fetched or verified by the author. Reliability is measured at runtime and written to stats.json; unreachable sources are skipped.",
+  "sources": [
+    {
+      "name": "0xRadikal-top100",
+      "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt",
+      "homepage": "https://github.com/0xRadikal/Free-v2ray-Configs",
+      "enabled": true
+    },
+    {
+      "name": "morpheusadam-vless",
+      "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vless.txt",
+      "homepage": "https://github.com/morpheusadam/v2ray-config",
+      "enabled": true
+    },
+    {
+      "name": "morpheusadam-vmess",
+      "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vmess.txt",
+      "homepage": "https://github.com/morpheusadam/v2ray-config",
+      "enabled": true
+    },
+    {
+      "name": "poommin2543-all",
+      "url": "https://github.com/poommin2543/v2ray-configsNew/raw/main/All_Configs_Sub.txt",
+      "homepage": "https://github.com/poommin2543/v2ray-configsNew",
+      "enabled": true
+    }
+  ]
+}
